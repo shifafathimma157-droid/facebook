@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="header">
+        <h2 class="logo">facebook</h2>
+        <div class="loginform">
+            <input type="text" class="logininp" placeholder="Enter Email ID">
+            <input type="text" class="logininp" placeholder="Enter Password">
+            <button class="loginsubmit">Login</button>
+        </div>
+   </div> 
+
+   <div class="container">
+        <div class="fbsignup">
+            <h3 class="fb">Facebook helps you connect and share with <br>the people in your life.</h3>
+            <img class="img" src="./facebook.jpg" alt="" height="350px">
+        </div>
+
+        <div class="signbox"> 
+            <h2>Sign Up</h2>   
+            <h3>It's free and anyone can join</h3>
+
+            <form class="signupform">
+                <div class="form-row">
+                    <label>First Name:</label>
+                    <input type="text" class="inputbox">
+                </div>    
+
+                <div class="form-row">
+                    <label>Last Name:</label>
+                    <input type="text" class="inputbox">
+                </div>
+
+                <div class="form-row">
+                    <label>Your Email:</label>
+                    <input type="text" class="inputbox">
+                </div>
+
+                <div class="form-row">
+                    <label>New Password:</label>
+                    <input type="password" class="inputbox">
+                </div>
+
+                <div class="form-row">
+                    <label>I am:</label>
+                    <select class="inputbox">
+                        <option value="">Select Sex</option>
+                        <option>Female</option>
+                        <option>Male</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <!-- ✅ FIXED birthday inputs inside the same div -->
+                <div class="form-row">
+                    <label>Birthday:</label>
+                    <div class="birthday">
+                        <input type="text" class="inputbox small" placeholder="Month">
+                        <input type="text" class="inputbox small" placeholder="Day">
+                        <input type="text" class="inputbox small" placeholder="Year">
+                    </div>
+                </div> 
+           
+                <p><a href="" class="link">Why do I need to provide this?</a></p>
+                <button class="signupbtn">Sign Up</button> 
+            </form>
+        </div> 
+    </div> 
+    
+</body>
+</html>
